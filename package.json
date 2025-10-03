@@ -1,0 +1,18 @@
+{
+  "name": "nkwally-developments",
+  "version": "1.0.0",
+  "description": "Nkwally Developments Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node \"Nkwally Developmets/server.js\"",
+    "dev": "node \"Nkwally Developmets/server.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "firebase": "^12.3.0"
+  }
+}
